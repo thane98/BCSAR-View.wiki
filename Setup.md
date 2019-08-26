@@ -9,8 +9,8 @@ For the command itself, BCSAR View expects to find two arguments which it needs 
 
 Below, you can find a sample commands for WAV <-> CWAV conversion. If you are using Ctrtool and Bannertool, you can copy these commands and modify the paths to point to wherever you installed them.
 
-**CWAV to WAV with Ctrtool:** D:\3DSTools\Ctrtool\ctrtool.exe --wav=${wavPath} ${cwavPath}
+**CWAV to WAV with Ctrtool:** D:\3DSTools\Ctrtool\ctrtool.exe --wav="${wavPath}" "${cwavPath}"
 
-**WAV to CWAV with Bannertool:** D:\3DSTools\bannertool.exe makecwav -i ${wavPath} -o ${cwavPath}
+**WAV to CWAV with Bannertool:** D:\3DSTools\bannertool.exe makecwav -i "${wavPath}" -o "${cwavPath}"
 
 Once you have entered your conversion commands in the preferences window, click "Confirm" to save.
